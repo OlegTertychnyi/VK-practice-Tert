@@ -1,0 +1,128 @@
+2026-05-17 23:42:28,118 INFO Loading cached dataset from /home/optert/VK-practice-Tert/artifacts/up0.001_ip0.001
+2026-05-17 23:42:29,325 INFO n_users=10000  n_items=19518  train_nnz=16920317  val_nnz=272843  test_nnz=127874
+2026-05-17 23:42:29,325 INFO Building content matrices (LightFM-ready, with identity).
+2026-05-17 23:42:29,471 INFO Building content matrices for ContentKNN (semantic-only, dense).
+2026-05-17 23:42:29,554 INFO == Random ==
+2026-05-17 23:42:34,153 INFO Random/val NDCG@10=0.0016
+2026-05-17 23:42:38,254 INFO Random/test NDCG@10=0.0009
+2026-05-17 23:42:38,266 INFO == MostPopular ==
+2026-05-17 23:42:42,334 INFO MostPopular/val NDCG@10=0.0000
+2026-05-17 23:42:46,245 INFO MostPopular/test NDCG@10=0.0000
+2026-05-17 23:42:46,256 INFO == ItemKNN ==
+2026-05-17 23:45:08,169 INFO ItemKNN/val NDCG@10=0.0000
+2026-05-17 23:45:16,720 INFO ItemKNN/test NDCG@10=0.0000
+2026-05-17 23:45:16,721 INFO == ContentKNN ==
+2026-05-17 23:45:16,721 INFO   ContentKNN/C-coarse-4  features=(19518, 4)
+2026-05-17 23:45:41,600 INFO     val NDCG@10=0.0015
+2026-05-17 23:45:56,090 INFO     test NDCG@10=0.0008
+2026-05-17 23:45:56,090 INFO   ContentKNN/C-mid-12  features=(19518, 12)
+2026-05-17 23:46:20,870 INFO     val NDCG@10=0.0018
+2026-05-17 23:46:34,813 INFO     test NDCG@10=0.0009
+2026-05-17 23:46:34,814 INFO   ContentKNN/C-fine-48  features=(19518, 48)
+2026-05-17 23:46:59,926 INFO     val NDCG@10=0.0020
+2026-05-17 23:47:14,921 INFO     test NDCG@10=0.0013
+2026-05-17 23:47:14,921 INFO   ContentKNN/C-cum16  features=(19518, 16)
+2026-05-17 23:47:38,081 INFO     val NDCG@10=0.0023
+2026-05-17 23:47:52,445 INFO     test NDCG@10=0.0010
+2026-05-17 23:47:52,446 INFO   ContentKNN/C-cum32  features=(19518, 32)
+2026-05-17 23:48:16,285 INFO     val NDCG@10=0.0038
+2026-05-17 23:48:29,830 INFO     test NDCG@10=0.0010
+2026-05-17 23:48:29,830 INFO   ContentKNN/C-full64  features=(19518, 64)
+2026-05-17 23:48:51,032 INFO     val NDCG@10=0.0053
+2026-05-17 23:49:05,963 INFO     test NDCG@10=0.0009
+2026-05-17 23:49:05,963 INFO == ALS ==
+2026-05-17 23:49:52,492 INFO ALS/val NDCG@10=0.0027
+2026-05-17 23:49:57,593 INFO ALS/test NDCG@10=0.0020
+2026-05-17 23:49:57,594 INFO == BPR ==
+2026-05-17 23:51:47,424 INFO BPR/val NDCG@10=0.0056
+2026-05-17 23:51:52,032 INFO BPR/test NDCG@10=0.0027
+2026-05-17 23:51:52,032 INFO == Hybrid (ALS + ContentKNN, alpha grid) ==
+2026-05-17 23:52:06,953 INFO   Hybrid alpha=0.0 / C-coarse-4 / val NDCG@10=0.0015
+2026-05-17 23:52:20,763 INFO   Hybrid alpha=0.0 / C-coarse-4 / test NDCG@10=0.0008
+2026-05-17 23:52:36,334 INFO   Hybrid alpha=0.2 / C-coarse-4 / val NDCG@10=0.0017
+2026-05-17 23:52:50,160 INFO   Hybrid alpha=0.2 / C-coarse-4 / test NDCG@10=0.0011
+2026-05-17 23:53:05,273 INFO   Hybrid alpha=0.4 / C-coarse-4 / val NDCG@10=0.0018
+2026-05-17 23:53:19,057 INFO   Hybrid alpha=0.4 / C-coarse-4 / test NDCG@10=0.0014
+2026-05-17 23:53:34,830 INFO   Hybrid alpha=0.6 / C-coarse-4 / val NDCG@10=0.0020
+2026-05-17 23:53:49,198 INFO   Hybrid alpha=0.6 / C-coarse-4 / test NDCG@10=0.0015
+2026-05-17 23:54:04,347 INFO   Hybrid alpha=0.8 / C-coarse-4 / val NDCG@10=0.0024
+2026-05-17 23:54:18,576 INFO   Hybrid alpha=0.8 / C-coarse-4 / test NDCG@10=0.0017
+2026-05-17 23:54:33,837 INFO   Hybrid alpha=1.0 / C-coarse-4 / val NDCG@10=0.0027
+2026-05-17 23:54:48,305 INFO   Hybrid alpha=1.0 / C-coarse-4 / test NDCG@10=0.0020
+2026-05-17 23:55:03,863 INFO   Hybrid alpha=0.0 / C-mid-12 / val NDCG@10=0.0018
+2026-05-17 23:55:18,453 INFO   Hybrid alpha=0.0 / C-mid-12 / test NDCG@10=0.0009
+2026-05-17 23:55:33,453 INFO   Hybrid alpha=0.2 / C-mid-12 / val NDCG@10=0.0017
+2026-05-17 23:55:49,776 INFO   Hybrid alpha=0.2 / C-mid-12 / test NDCG@10=0.0009
+2026-05-17 23:56:04,805 INFO   Hybrid alpha=0.4 / C-mid-12 / val NDCG@10=0.0016
+2026-05-17 23:56:19,986 INFO   Hybrid alpha=0.4 / C-mid-12 / test NDCG@10=0.0010
+2026-05-17 23:56:35,169 INFO   Hybrid alpha=0.6 / C-mid-12 / val NDCG@10=0.0017
+2026-05-17 23:56:50,592 INFO   Hybrid alpha=0.6 / C-mid-12 / test NDCG@10=0.0010
+2026-05-17 23:57:05,439 INFO   Hybrid alpha=0.8 / C-mid-12 / val NDCG@10=0.0025
+2026-05-17 23:57:20,940 INFO   Hybrid alpha=0.8 / C-mid-12 / test NDCG@10=0.0016
+2026-05-17 23:57:35,822 INFO   Hybrid alpha=1.0 / C-mid-12 / val NDCG@10=0.0027
+2026-05-17 23:57:51,407 INFO   Hybrid alpha=1.0 / C-mid-12 / test NDCG@10=0.0020
+2026-05-17 23:58:05,423 INFO   Hybrid alpha=0.0 / C-fine-48 / val NDCG@10=0.0020
+2026-05-17 23:58:19,970 INFO   Hybrid alpha=0.0 / C-fine-48 / test NDCG@10=0.0013
+2026-05-17 23:58:34,024 INFO   Hybrid alpha=0.2 / C-fine-48 / val NDCG@10=0.0022
+2026-05-17 23:58:48,640 INFO   Hybrid alpha=0.2 / C-fine-48 / test NDCG@10=0.0013
+2026-05-17 23:59:02,883 INFO   Hybrid alpha=0.4 / C-fine-48 / val NDCG@10=0.0022
+2026-05-17 23:59:17,736 INFO   Hybrid alpha=0.4 / C-fine-48 / test NDCG@10=0.0012
+2026-05-17 23:59:32,311 INFO   Hybrid alpha=0.6 / C-fine-48 / val NDCG@10=0.0022
+2026-05-17 23:59:47,171 INFO   Hybrid alpha=0.6 / C-fine-48 / test NDCG@10=0.0014
+2026-05-18 00:00:01,366 INFO   Hybrid alpha=0.8 / C-fine-48 / val NDCG@10=0.0027
+2026-05-18 00:00:16,481 INFO   Hybrid alpha=0.8 / C-fine-48 / test NDCG@10=0.0017
+2026-05-18 00:00:31,744 INFO   Hybrid alpha=1.0 / C-fine-48 / val NDCG@10=0.0027
+2026-05-18 00:00:46,778 INFO   Hybrid alpha=1.0 / C-fine-48 / test NDCG@10=0.0020
+2026-05-18 00:01:00,760 INFO   Hybrid alpha=0.0 / C-cum16 / val NDCG@10=0.0023
+2026-05-18 00:01:15,697 INFO   Hybrid alpha=0.0 / C-cum16 / test NDCG@10=0.0010
+2026-05-18 00:01:29,901 INFO   Hybrid alpha=0.2 / C-cum16 / val NDCG@10=0.0024
+2026-05-18 00:01:44,612 INFO   Hybrid alpha=0.2 / C-cum16 / test NDCG@10=0.0011
+2026-05-18 00:01:58,718 INFO   Hybrid alpha=0.4 / C-cum16 / val NDCG@10=0.0027
+2026-05-18 00:02:13,513 INFO   Hybrid alpha=0.4 / C-cum16 / test NDCG@10=0.0012
+2026-05-18 00:02:27,842 INFO   Hybrid alpha=0.6 / C-cum16 / val NDCG@10=0.0023
+2026-05-18 00:02:42,660 INFO   Hybrid alpha=0.6 / C-cum16 / test NDCG@10=0.0015
+2026-05-18 00:02:57,180 INFO   Hybrid alpha=0.8 / C-cum16 / val NDCG@10=0.0026
+2026-05-18 00:03:11,924 INFO   Hybrid alpha=0.8 / C-cum16 / test NDCG@10=0.0018
+2026-05-18 00:03:26,188 INFO   Hybrid alpha=1.0 / C-cum16 / val NDCG@10=0.0027
+2026-05-18 00:03:41,080 INFO   Hybrid alpha=1.0 / C-cum16 / test NDCG@10=0.0020
+2026-05-18 00:03:55,059 INFO   Hybrid alpha=0.0 / C-cum32 / val NDCG@10=0.0038
+2026-05-18 00:04:09,522 INFO   Hybrid alpha=0.0 / C-cum32 / test NDCG@10=0.0010
+2026-05-18 00:04:23,535 INFO   Hybrid alpha=0.2 / C-cum32 / val NDCG@10=0.0034
+2026-05-18 00:04:38,597 INFO   Hybrid alpha=0.2 / C-cum32 / test NDCG@10=0.0012
+2026-05-18 00:04:52,773 INFO   Hybrid alpha=0.4 / C-cum32 / val NDCG@10=0.0032
+2026-05-18 00:05:07,538 INFO   Hybrid alpha=0.4 / C-cum32 / test NDCG@10=0.0013
+2026-05-18 00:05:21,638 INFO   Hybrid alpha=0.6 / C-cum32 / val NDCG@10=0.0027
+2026-05-18 00:05:36,461 INFO   Hybrid alpha=0.6 / C-cum32 / test NDCG@10=0.0016
+2026-05-18 00:05:53,666 INFO   Hybrid alpha=0.8 / C-cum32 / val NDCG@10=0.0028
+2026-05-18 00:06:08,331 INFO   Hybrid alpha=0.8 / C-cum32 / test NDCG@10=0.0019
+2026-05-18 00:06:22,738 INFO   Hybrid alpha=1.0 / C-cum32 / val NDCG@10=0.0027
+2026-05-18 00:06:37,648 INFO   Hybrid alpha=1.0 / C-cum32 / test NDCG@10=0.0020
+2026-05-18 00:06:51,657 INFO   Hybrid alpha=0.0 / C-full64 / val NDCG@10=0.0053
+2026-05-18 00:07:06,600 INFO   Hybrid alpha=0.0 / C-full64 / test NDCG@10=0.0009
+2026-05-18 00:07:21,038 INFO   Hybrid alpha=0.2 / C-full64 / val NDCG@10=0.0047
+2026-05-18 00:07:35,798 INFO   Hybrid alpha=0.2 / C-full64 / test NDCG@10=0.0011
+2026-05-18 00:07:50,576 INFO   Hybrid alpha=0.4 / C-full64 / val NDCG@10=0.0038
+2026-05-18 00:08:05,918 INFO   Hybrid alpha=0.4 / C-full64 / test NDCG@10=0.0013
+2026-05-18 00:08:20,287 INFO   Hybrid alpha=0.6 / C-full64 / val NDCG@10=0.0028
+2026-05-18 00:08:35,288 INFO   Hybrid alpha=0.6 / C-full64 / test NDCG@10=0.0015
+2026-05-18 00:08:49,646 INFO   Hybrid alpha=0.8 / C-full64 / val NDCG@10=0.0028
+2026-05-18 00:09:04,535 INFO   Hybrid alpha=0.8 / C-full64 / test NDCG@10=0.0020
+2026-05-18 00:09:19,006 INFO   Hybrid alpha=1.0 / C-full64 / val NDCG@10=0.0027
+2026-05-18 00:09:33,889 INFO   Hybrid alpha=1.0 / C-full64 / test NDCG@10=0.0020
+2026-05-18 00:09:33,889 INFO == RRF (Reciprocal Rank Fusion) ==
+2026-05-18 00:09:33,889 INFO   RRF(ALS+BPR) / none (k=2 components)
+2026-05-18 00:10:30,438 INFO     val NDCG@10=0.0039
+2026-05-18 00:11:25,755 INFO     test NDCG@10=0.0025
+2026-05-18 00:11:25,770 INFO   RRF(ALS+CKNN) / C-full64 (k=2 components)
+2026-05-18 00:12:31,817 INFO     val NDCG@10=0.0043
+2026-05-18 00:13:35,004 INFO     test NDCG@10=0.0015
+2026-05-18 00:13:35,019 INFO   RRF(ALS+CKNN) / C-fine-48 (k=2 components)
+2026-05-18 00:14:41,878 INFO     val NDCG@10=0.0025
+2026-05-18 00:15:47,151 INFO     test NDCG@10=0.0016
+2026-05-18 00:15:47,168 INFO   RRF(ALS+CKNN) / C-cum16 (k=2 components)
+2026-05-18 00:16:53,547 INFO     val NDCG@10=0.0026
+2026-05-18 00:17:57,082 INFO     test NDCG@10=0.0015
+2026-05-18 00:17:57,098 INFO   RRF(ALS+BPR+CKNN) / C-full64 (k=3 components)
+2026-05-18 00:19:28,791 INFO     val NDCG@10=0.0038
+2026-05-18 00:20:56,724 INFO     test NDCG@10=0.0022
+2026-05-18 00:20:56,749 INFO Wrote 520 rows to /home/optert/VK-practice-Tert/results/experiments_up0.001_ip0.001.csv

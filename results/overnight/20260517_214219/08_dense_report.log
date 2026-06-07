@@ -1,0 +1,9 @@
+2026-05-18 07:50:36,695 INFO Loaded 580 rows from /home/optert/VK-practice-Tert/results/experiments_up0.001_ip0.001.csv
+2026-05-18 07:50:36,928 INFO wrote /home/optert/VK-practice-Tert/results/plots/up0.001_ip0.001_models_bar.png
+2026-05-18 07:50:37,059 INFO wrote /home/optert/VK-practice-Tert/results/plots/up0.001_ip0.001_semantic_curve_test.png
+2026-05-18 07:50:37,192 INFO wrote /home/optert/VK-practice-Tert/results/plots/up0.001_ip0.001_semantic_curve_val.png
+2026-05-18 07:50:37,290 INFO wrote /home/optert/VK-practice-Tert/results/plots/up0.001_ip0.001_granularity_test.png
+2026-05-18 07:50:37,410 INFO wrote /home/optert/VK-practice-Tert/results/plots/up0.001_ip0.001_lightfm_signals.png
+2026-05-18 07:50:37,639 INFO wrote /home/optert/VK-practice-Tert/results/plots/up0.001_ip0.001_hybrid_alpha.png
+2026-05-18 07:50:37,932 INFO wrote /home/optert/VK-practice-Tert/results/plots/up0.001_ip0.001_segments.png
+2026-05-18 07:50:37,944 INFO Report written to /home/optert/VK-practice-Tert/reports/final_report_up0.001_ip0.001.md

@@ -1,0 +1,18 @@
+2026-05-18 02:30:01,522 INFO Loading cached dataset from /home/optert/VK-practice-Tert/artifacts/up0.001_ip0.001
+2026-05-18 02:30:02,656 INFO n_users=10000  n_items=19518  train_nnz=16920317  val_nnz=272843  test_nnz=127874
+2026-05-18 02:30:02,656 INFO Building content matrices (LightFM-ready, with identity).
+2026-05-18 02:30:02,793 INFO Building content matrices for ContentKNN (semantic-only, dense).
+2026-05-18 02:30:02,871 INFO == LightFM (per content variant) ==
+2026-05-18 02:30:02,871 INFO   LightFM/none  -- skipped (not in whitelist)
+2026-05-18 02:30:02,871 INFO   LightFM/C-coarse-4  -- skipped (not in whitelist)
+2026-05-18 02:30:02,871 INFO   LightFM/C-mid-12  -- skipped (not in whitelist)
+2026-05-18 02:30:02,871 INFO   LightFM/C-fine-48  -- skipped (not in whitelist)
+2026-05-18 02:30:02,871 INFO   LightFM/C-cum16  -- skipped (not in whitelist)
+2026-05-18 02:30:02,871 INFO   LightFM/C-cum32  -- skipped (not in whitelist)
+2026-05-18 02:30:02,871 INFO   LightFM/C-full64  feats=(19518, 19582) nnz=1268670
+2026-05-18 07:50:30,194 INFO     val NDCG@10=0.0025
+2026-05-18 07:50:35,089 INFO     test NDCG@10=0.0018
+2026-05-18 07:50:35,105 INFO   LightFM/F-author  -- skipped (not in whitelist)
+2026-05-18 07:50:35,105 INFO   LightFM/F-format  -- skipped (not in whitelist)
+2026-05-18 07:50:35,105 INFO   LightFM/F-combo  -- skipped (not in whitelist)
+2026-05-18 07:50:35,105 INFO Wrote 10 rows to /home/optert/VK-practice-Tert/results/experiments_up0.001_ip0.001.csv

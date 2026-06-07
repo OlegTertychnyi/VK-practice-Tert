@@ -1,0 +1,103 @@
+seed: 42
+data:
+  hf_repo: deepvk/VK-LSVD
+  local_dir: data/VK-LSVD
+  subset: up0.001_ip0.001
+  n_train_weeks: 24
+  val_week: 24
+  test_week: 25
+  positive:
+    completion_threshold: 0.5
+    use_like: true
+    use_bookmark: true
+    use_share: true
+eval:
+  ks:
+  - 10
+  - 20
+  - 50
+  - 100
+  segments:
+    cold_item_max_train_count: 5
+    light_user_quantile: 0.25
+    heavy_user_quantile: 0.75
+content_variants:
+- name: none
+  kind: none
+- name: C-coarse-4
+  kind: semantic
+  slice:
+  - 0
+  - 4
+- name: C-mid-12
+  kind: semantic
+  slice:
+  - 4
+  - 16
+- name: C-fine-48
+  kind: semantic
+  slice:
+  - 16
+  - 64
+- name: C-cum16
+  kind: semantic
+  slice:
+  - 0
+  - 16
+- name: C-cum32
+  kind: semantic
+  slice:
+  - 0
+  - 32
+- name: C-full64
+  kind: semantic
+  slice:
+  - 0
+  - 64
+- name: F-author
+  kind: author
+- name: F-format
+  kind: format
+- name: F-combo
+  kind: combo
+  slice:
+  - 0
+  - 4
+models:
+  random: {}
+  popularity: {}
+  itemknn:
+    k_neighbors: 100
+    shrink: 100
+  content_knn:
+    k_neighbors: 100
+  als:
+    factors: 128
+    regularization: 0.0005170303253622145
+    iterations: 20
+    alpha: 178.21445619981995
+    _tuned_ndcg10: 0.00271
+  bpr:
+    factors: 64
+    learning_rate: 0.05323972482548894
+    regularization: 3.634722105672283e-05
+    iterations: 50
+    _tuned_ndcg10: 0.00604
+  hybrid:
+    alphas:
+    - 0.0
+    - 0.2
+    - 0.4
+    - 0.6
+    - 0.8
+    - 1.0
+  lightfm:
+    no_components: 64
+    loss: warp
+    epochs: 18
+    learning_rate: 0.05
+    item_alpha: 1.0e-06
+    user_alpha: 1.0e-06
+    n_jobs: 8
+    variant_whitelist:
+    - C-full64

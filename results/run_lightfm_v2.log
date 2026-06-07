@@ -1,0 +1,26 @@
+2026-05-02 15:51:30,271 INFO Loading cached dataset from /home/optert/VK-practice-Tert/artifacts/up0.001_ip0.001
+2026-05-02 15:51:31,944 INFO n_users=10000  n_items=19518  train_nnz=16920317  val_nnz=272843  test_nnz=127874
+2026-05-02 15:51:31,944 INFO Building content matrices (LightFM-ready, with identity).
+2026-05-02 15:51:32,107 INFO Building content matrices for ContentKNN (semantic-only, dense).
+2026-05-02 15:51:32,195 INFO == LightFM (per content variant) ==
+2026-05-02 15:51:32,195 INFO   LightFM/none  feats=(19518, 19518) nnz=19518
+2026-05-02 15:52:22,012 INFO     val NDCG@10=0.0019
+2026-05-02 15:52:28,201 INFO     test NDCG@10=0.0010
+2026-05-02 15:52:28,224 INFO   LightFM/C-coarse-4  feats=(19518, 19522) nnz=97590
+2026-05-02 16:01:33,594 INFO     val NDCG@10=0.0019
+2026-05-02 16:01:40,493 INFO     test NDCG@10=0.0010
+2026-05-02 16:01:40,513 INFO   LightFM/C-mid-12  -- skipped (not in whitelist)
+2026-05-02 16:01:40,513 INFO   LightFM/C-fine-48  -- skipped (not in whitelist)
+2026-05-02 16:01:40,513 INFO   LightFM/C-cum16  -- skipped (not in whitelist)
+2026-05-02 16:01:40,513 INFO   LightFM/C-cum32  -- skipped (not in whitelist)
+2026-05-02 16:01:40,513 INFO   LightFM/C-full64  -- skipped (not in whitelist)
+2026-05-02 16:01:40,514 INFO   LightFM/F-author  feats=(19518, 24454) nnz=39036
+2026-05-02 16:02:54,675 INFO     val NDCG@10=0.0022
+2026-05-02 16:03:00,611 INFO     test NDCG@10=0.0012
+2026-05-02 16:03:00,626 INFO   LightFM/F-format  feats=(19518, 19530) nnz=39036
+2026-05-02 16:04:42,439 INFO     val NDCG@10=0.0020
+2026-05-02 16:04:48,399 INFO     test NDCG@10=0.0011
+2026-05-02 16:04:48,425 INFO   LightFM/F-combo  feats=(19518, 24470) nnz=136626
+2026-05-02 16:13:26,415 INFO     val NDCG@10=0.0020
+2026-05-02 16:13:33,506 INFO     test NDCG@10=0.0010
+2026-05-02 16:13:33,526 INFO Wrote 50 rows to /home/optert/VK-practice-Tert/results/experiments_up0.001_ip0.001.csv

@@ -1,0 +1,5 @@
+2026-05-18 09:17:20,497 INFO Loaded 90 rows from /home/optert/VK-practice-Tert/results/experiments_ur0.01_ir0.01.csv
+2026-05-18 09:17:20,691 INFO wrote /home/optert/VK-practice-Tert/results/plots/ur0.01_ir0.01_models_bar.png
+2026-05-18 09:17:20,825 INFO wrote /home/optert/VK-practice-Tert/results/plots/ur0.01_ir0.01_lightfm_signals.png
+2026-05-18 09:17:21,089 INFO wrote /home/optert/VK-practice-Tert/results/plots/ur0.01_ir0.01_segments.png
+2026-05-18 09:17:21,100 INFO Report written to /home/optert/VK-practice-Tert/reports/final_report_ur0.01_ir0.01.md

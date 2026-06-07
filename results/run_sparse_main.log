@@ -1,0 +1,18 @@
+2026-05-17 08:38:37,062 INFO Loading cached dataset from /content/proj/artifacts/ur0.01_ir0.01
+2026-05-17 08:38:37,446 INFO n_users=80732  n_items=81919  train_nnz=1752170  val_nnz=59764  test_nnz=48908
+2026-05-17 08:38:37,446 INFO Building content matrices (LightFM-ready, with identity).
+2026-05-17 08:38:38,199 INFO Building content matrices for ContentKNN (semantic-only, dense).
+2026-05-17 08:38:38,720 INFO == Random ==
+2026-05-17 08:39:28,644 INFO Random/val NDCG@10=0.0000
+2026-05-17 08:40:11,240 INFO Random/test NDCG@10=0.0001
+2026-05-17 08:40:11,255 INFO == MostPopular ==
+2026-05-17 08:41:00,886 INFO MostPopular/val NDCG@10=0.0011
+2026-05-17 08:41:43,090 INFO MostPopular/test NDCG@10=0.0001
+2026-05-17 08:41:43,104 INFO == ALS ==
+2026-05-17 08:43:17,124 INFO ALS/val NDCG@10=0.0234
+2026-05-17 08:44:04,532 INFO ALS/test NDCG@10=0.0185
+2026-05-17 08:44:04,532 INFO == BPR ==
+2026-05-17 08:46:31,939 INFO BPR/val NDCG@10=0.0179
+2026-05-17 08:47:20,746 INFO BPR/test NDCG@10=0.0136
+2026-05-17 08:47:20,746 INFO == Hybrid (ALS + ContentKNN, alpha grid) ==
+2026-05-17 08:47:20,747 INFO Wrote 40 rows to /content/proj/results/experiments_ur0.01_ir0.01.csv

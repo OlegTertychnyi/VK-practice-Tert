@@ -1,0 +1,8 @@
+2026-05-02 14:56:43,431 INFO Loading cached dataset from /home/optert/VK-practice-Tert/artifacts/up0.001_ip0.001
+2026-05-02 14:56:45,018 INFO n_users=10000  n_items=19518  train_nnz=16920317  val_nnz=272843  test_nnz=127874
+2026-05-02 14:56:45,018 INFO Building content matrices (LightFM-ready, with identity).
+2026-05-02 14:56:45,208 INFO Building content matrices for ContentKNN (semantic-only, dense).
+2026-05-02 14:56:45,316 INFO == LightFM (per content variant) ==
+2026-05-02 14:56:45,316 INFO   LightFM/none  feats=(19518, 19518)
+2026-05-02 15:08:25,842 INFO     val NDCG@10=0.0022
+2026-05-02 15:08:25,859 INFO   LightFM/C-coarse-4  feats=(19518, 19522)

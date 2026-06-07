@@ -1,0 +1,18 @@
+2026-05-17 08:54:47,783 INFO Loading cached dataset from /content/proj/artifacts/up0.001_ip0.001
+2026-05-17 08:54:49,106 INFO n_users=10000  n_items=19518  train_nnz=16920317  val_nnz=272843  test_nnz=127874
+2026-05-17 08:54:49,106 INFO Building content matrices (LightFM-ready, with identity).
+2026-05-17 08:54:49,328 INFO Building content matrices for ContentKNN (semantic-only, dense).
+2026-05-17 08:54:49,479 INFO == LightFM (per content variant) ==
+2026-05-17 08:54:49,479 INFO   LightFM/none  -- skipped (not in whitelist)
+2026-05-17 08:54:49,479 INFO   LightFM/C-coarse-4  -- skipped (not in whitelist)
+2026-05-17 08:54:49,479 INFO   LightFM/C-mid-12  -- skipped (not in whitelist)
+2026-05-17 08:54:49,480 INFO   LightFM/C-fine-48  -- skipped (not in whitelist)
+2026-05-17 08:54:49,480 INFO   LightFM/C-cum16  -- skipped (not in whitelist)
+2026-05-17 08:54:49,480 INFO   LightFM/C-cum32  -- skipped (not in whitelist)
+2026-05-17 08:54:49,480 INFO   LightFM/C-full64  feats=(19518, 19582) nnz=1268670
+2026-05-17 09:43:00,572 INFO     val NDCG@10=0.0021
+2026-05-17 09:43:11,113 INFO     test NDCG@10=0.0012
+2026-05-17 09:43:11,135 INFO   LightFM/F-author  -- skipped (not in whitelist)
+2026-05-17 09:43:11,135 INFO   LightFM/F-format  -- skipped (not in whitelist)
+2026-05-17 09:43:11,135 INFO   LightFM/F-combo  -- skipped (not in whitelist)
+2026-05-17 09:43:11,137 INFO Wrote 10 rows to /content/proj/results/experiments_up0.001_ip0.001.csv

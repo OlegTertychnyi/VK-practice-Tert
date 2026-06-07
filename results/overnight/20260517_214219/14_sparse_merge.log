@@ -1,0 +1,10 @@
+experiments_ur0.01_ir0.01.non_lightfm_tuned.csv: 90 строк
+experiments_ur0.01_ir0.01.lightfm_e15.csv: 50 строк
+Merged sparse total: 90 строк
+model
+ALS            10
+BPR            10
+LightFM        50
+MostPopular    10
+Random         10
+dtype: int64

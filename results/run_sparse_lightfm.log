@@ -1,0 +1,26 @@
+2026-05-17 08:25:13,931 INFO Loading cached dataset from /content/proj/artifacts/ur0.01_ir0.01
+2026-05-17 08:25:14,561 INFO n_users=80732  n_items=81919  train_nnz=1752170  val_nnz=59764  test_nnz=48908
+2026-05-17 08:25:14,561 INFO Building content matrices (LightFM-ready, with identity).
+2026-05-17 08:25:15,360 INFO Building content matrices for ContentKNN (semantic-only, dense).
+2026-05-17 08:25:15,894 INFO == LightFM (per content variant) ==
+2026-05-17 08:25:15,894 INFO   LightFM/none  feats=(81919, 81919) nnz=81919
+2026-05-17 08:26:21,563 INFO     val NDCG@10=0.0082
+2026-05-17 08:27:05,050 INFO     test NDCG@10=0.0064
+2026-05-17 08:27:05,072 INFO   LightFM/C-coarse-4  feats=(81919, 81923) nnz=409595
+2026-05-17 08:28:23,345 INFO     val NDCG@10=0.0103
+2026-05-17 08:29:06,140 INFO     test NDCG@10=0.0084
+2026-05-17 08:29:06,156 INFO   LightFM/C-mid-12  -- skipped (not in whitelist)
+2026-05-17 08:29:06,156 INFO   LightFM/C-fine-48  -- skipped (not in whitelist)
+2026-05-17 08:29:06,156 INFO   LightFM/C-cum16  -- skipped (not in whitelist)
+2026-05-17 08:29:06,156 INFO   LightFM/C-cum32  -- skipped (not in whitelist)
+2026-05-17 08:29:06,156 INFO   LightFM/C-full64  -- skipped (not in whitelist)
+2026-05-17 08:29:06,156 INFO   LightFM/F-author  feats=(81919, 116300) nnz=163838
+2026-05-17 08:30:16,897 INFO     val NDCG@10=0.0101
+2026-05-17 08:31:01,257 INFO     test NDCG@10=0.0086
+2026-05-17 08:31:01,284 INFO   LightFM/F-format  feats=(81919, 81931) nnz=163838
+2026-05-17 08:32:10,362 INFO     val NDCG@10=0.0071
+2026-05-17 08:32:53,422 INFO     test NDCG@10=0.0059
+2026-05-17 08:32:53,440 INFO   LightFM/F-combo  feats=(81919, 116316) nnz=573433
+2026-05-17 08:34:22,643 INFO     val NDCG@10=0.0086
+2026-05-17 08:35:08,035 INFO     test NDCG@10=0.0072
+2026-05-17 08:35:08,055 INFO Wrote 50 rows to /content/proj/results/experiments_ur0.01_ir0.01.csv
